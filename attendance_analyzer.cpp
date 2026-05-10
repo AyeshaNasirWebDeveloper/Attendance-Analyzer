@@ -5,13 +5,13 @@ int main() {
 
     // Step 1: Hard-coded identity
     string name = "Ayesha Nasir";
-    string studentID = "BC250400982";
+    string studentID = "BC123456789";
 
     cout << "Name: " << name << endl;
     cout << "Student ID: " << studentID << endl << endl;
 
     // Step 2: Extract digits manually (NO arrays, NO strings)
-    int id = 250400982;
+    int id = 123456789;
 
     int d1 = id / 100000000;        // 1st digit
     int d2 = (id / 1000000) % 10;   // 3rd digit
